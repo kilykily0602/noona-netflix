@@ -1,0 +1,10 @@
+{
+  "name": "noona-netflix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TMDB 현재상영작을 보여주는 학습용 Netflix 스타일 웹앱",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "dev": "npx --yes serve ."
+  }
+}

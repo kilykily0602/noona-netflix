@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TMDB 현재상영작을 보여주는 학습용 Noonaflix 웹앱"
+    />
+    <meta name="theme-color" content="#0b0b0b" />
+    <title>Noonaflix — 현재 상영작</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="./" class="logo" aria-label="Noonaflix 홈">NOONAFLIX</a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#now-playing" class="nav-link is-active">현재 상영</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-live="polite">
+        <div class="hero-backdrop" id="hero-backdrop"></div>
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+          <p class="hero-eyebrow">지금 극장에서</p>
+          <h1 class="hero-title" id="hero-title">불러오는 중…</h1>
+          <p class="hero-overview" id="hero-overview"></p>
+          <div class="hero-meta" id="hero-meta"></div>
+        </div>
+      </section>
+
+      <section class="row" id="now-playing">
+        <div class="row-header">
+          <h2 class="row-title">현재 상영 중</h2>
+          <p class="row-subtitle">극장에서 만날 수 있는 작품들</p>
+        </div>
+
+        <div class="status" id="status" role="status">영화를 불러오는 중…</div>
+        <div class="movie-grid" id="movie-grid" hidden></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>학습용 프로젝트 · 데이터 제공: <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a></p>
+      <p class="footer-note">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+# 의존성 / 로컬
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 로컬 API 키 (학습 배포 시에만 예외적으로 포함)
+config.js

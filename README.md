@@ -12,7 +12,7 @@ HTML / CSS / JavaScript만 사용합니다.
 | `index.html` | 페이지 구조 |
 | `style.css` | 스타일 (반응형) |
 | `script.js` | TMDB 호출·화면 렌더 |
-| `config.js` | API 키 (로컬에서 생성, Git 제외) |
+| `config.js` | API 키 (학습 배포용으로 저장소에 포함) |
 | `config.example.js` | API 키 설정 예시 |
 | `favicon.svg` | 파비콘 |
 
@@ -23,8 +23,7 @@ HTML / CSS / JavaScript만 사용합니다.
 
 ## 로컬에서 실행
 
-1. `config.example.js`를 복사해 `config.js`를 만듭니다.
-2. `config.js`에 본인 API 키를 넣습니다.
+1. `config.js`에 본인 API 키가 들어 있는지 확인합니다. (저장소에 포함되어 있습니다)
 
 ```js
 window.APP_CONFIG = {
@@ -32,7 +31,7 @@ window.APP_CONFIG = {
 };
 ```
 
-3. 프로젝트 폴더에서 서버를 켭니다.
+2. 프로젝트 폴더에서 서버를 켭니다.
 
 ```bash
 npm start
@@ -44,7 +43,7 @@ PowerShell에서 `npx` 오류가 나면:
 npx.cmd --yes serve .
 ```
 
-4. 브라우저에서 `http://localhost:3000` 접속
+3. 브라우저에서 `http://localhost:3000` 접속
 
 ## 학습용 배포
 
@@ -54,7 +53,7 @@ npx.cmd --yes serve .
 
 - 배포하는 파일 묶음에 **`config.js`가 반드시** 들어가야 영화가 보입니다.
 - 배포 후에는 키가 공개된다고 보고, 학습이 끝나면 TMDB에서 키를 재발급하는 것을 권장합니다.
-- 이 저장소의 `.gitignore`는 `config.js`를 막아 두었습니다. GitHub Pages로 올릴 때만 예외적으로 커밋하거나, Netlify처럼 폴더를 직접 올리는 방식을 쓰세요.
+- 이 저장소에는 학습 편의를 위해 `config.js`(API 키)가 포함되어 있습니다. 키가 공개된다는 점을 이해하고 사용하세요.
 
 ### 방법 A — Netlify Drop (가장 쉬움)
 
@@ -73,7 +72,7 @@ npx.cmd --yes serve .
 
 | 상황 | 키 노출? | 권장 |
 |------|----------|------|
-| 로컬만 사용 | 본인 PC에만 존재 | `config.js`를 Git에 올리지 않기 |
+| 로컬만 사용 | 저장소에 키가 있으면 공개됨 | 비공개 저장소 또는 키 재발급 |
 | 학습용 공개 배포 | 예, 브라우저에 보임 | 배포 후 키 재발급 가능하면 OK |
 | 실서비스 | 숨겨야 함 | 서버/서버리스에서 TMDB 호출 |
 

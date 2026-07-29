@@ -47,7 +47,25 @@ npx.cmd --yes serve .
 
 ## 학습용 배포
 
-정적 호스팅이면 됩니다. 추천 순서: **Netlify Drop → GitHub Pages**.
+정적 호스팅이면 됩니다. 추천: **GitHub Pages** (로그인 없이 공개) / Netlify Drop / Vercel.
+
+### Vercel에서 로그인을 묻는 경우
+
+배포 주소가 `*.vercel.app`인데 로그인 화면이 나오면, Vercel Authentication이 켜져 있는 것입니다.
+
+1. [Vercel Dashboard](https://vercel.com/dashboard) → 프로젝트 `noona-netflix` 선택
+2. **Settings** → **Deployment Protection**
+3. **Vercel Authentication** 을 **Disabled** (또는 Off) 로 바꾼 뒤 **Save**
+
+저장 후 시크릿/다른 브라우저로 `https://noona-netflix-sigma.vercel.app` 를 다시 열어보세요.
+
+### GitHub Pages (로그인 없이 공개)
+
+이 저장소에 Pages 배포 워크플로가 포함되어 있습니다.
+
+1. GitHub 저장소 → **Settings** → **Pages**
+2. Source를 **GitHub Actions** 로 선택 (처음 한 번)
+3. 잠시 후 공개 주소: `https://kilykily0602.github.io/noona-netflix/`
 
 ### 공통 주의
 
